@@ -1,0 +1,1 @@
+# Quiz Game - PDS Trabalho\n\n## Status\nCompleted\n\n## Original Plan Steps\n1. Create quiz.py - DONE\n2. Test execution\n3. Verify ranking\n4. Rename file\n\n**Task complete: Run `python quiz.py` to play!**
